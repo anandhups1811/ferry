@@ -2,11 +2,13 @@
 
 Browse your Android phone from a Mac and copy files or whole folders in either direction over USB. Ferry uses the Media Transfer Protocol (MTP). You don’t need USB debugging, an Android app, a cloud account or Wi-Fi.
 
-**Apple silicon · macOS 14 or later · MIT**
+**[Download Ferry 1.0 for Mac](https://github.com/anandhups1811/ferry/releases/download/v1.0.0/Ferry-1.0-arm64.dmg)** · [All releases](https://github.com/anandhups1811/ferry/releases) · [Report an issue](https://github.com/anandhups1811/ferry/issues/new)
+
+Apple silicon · macOS 14 or later · [MIT](LICENSE)
 
 ## Install
 
-1. Download **Ferry-1.0-arm64.dmg** from this repository’s **Releases** page.
+1. Download **Ferry-1.0-arm64.dmg** from the [release page](https://github.com/anandhups1811/ferry/releases/tag/v1.0.0).
 2. Open the disk image, drag **Ferry** into **Applications**, then eject the disk image.
 3. Launch Ferry and connect your unlocked phone using a USB cable that supports data. In the phone’s USB notification, choose **File transfer** or **File transfer / Android Auto**. Approve any file-access prompts.
 
@@ -55,7 +57,7 @@ For a diagnostic scan, quit Ferry first and run the following command in Termina
 /Applications/Ferry.app/Contents/MacOS/Ferry --probe
 ```
 
-To report a problem, open an issue with your Mac model, macOS version, phone model, Android version and the steps that triggered it. Remove personal filenames, account names and device identifiers from any logs or screenshots.
+To report a problem, [open an issue](https://github.com/anandhups1811/ferry/issues/new) with your Mac model, macOS version, phone model, Android version and the steps that triggered it. Remove personal filenames, account names and device identifiers from any logs or screenshots.
 
 ## Build from source
 

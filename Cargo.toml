@@ -3,6 +3,7 @@ name = "ferry"
 version = "1.0.0"
 edition = "2024"
 license = "MIT"
+repository = "https://github.com/anandhups1811/ferry"
 description = "Browse Android storage and transfer files over USB on macOS"
 
 [dependencies]
