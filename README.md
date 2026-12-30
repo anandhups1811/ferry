@@ -2,9 +2,15 @@
 
 Browse your Android phone from a Mac and copy files or whole folders in either direction over USB. Ferry uses the Media Transfer Protocol (MTP). You don’t need USB debugging, an Android app, a cloud account or Wi-Fi.
 
-**[Download Ferry 1.0 for Mac](https://github.com/anandhups1811/ferry/releases/download/v1.0.0/Ferry-1.0-arm64.dmg)** · [All releases](https://github.com/anandhups1811/ferry/releases) · [Report an issue](https://github.com/anandhups1811/ferry/issues/new)
+**[Download Ferry 1.0 for Mac](https://github.com/anandhups1811/ferry/releases/download/v1.0.0/Ferry-1.0-arm64.dmg)** · [All releases](https://github.com/anandhups1811/ferry/releases) · [Report an issue](https://github.com/anandhups1811/ferry/issues/new) · [MIT](LICENSE)
 
-Apple silicon · macOS 14 or later · [MIT](LICENSE)
+## Compatibility
+
+The Ferry 1.0 download requires **macOS Sonoma 14.0 or later** on a **Mac with Apple silicon (M1 or newer)**. The DMG does not support Intel Macs.
+
+To check your chip and macOS version, open the Apple menu and choose **About This Mac**.
+
+Your Android phone must support **File transfer (MTP)** over USB. A minimum Android version has yet to be verified.
 
 ## Install
 
