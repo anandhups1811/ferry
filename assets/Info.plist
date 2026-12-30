@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Ferry</string>
+  <key>CFBundleDisplayName</key><string>Ferry</string>
+  <key>CFBundleIdentifier</key><string>local.ferry.androidtransfer</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleExecutable</key><string>Ferry</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleIconFile</key><string>Ferry.icns</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHumanReadableCopyright</key><string>Android file transfer over USB</string>
+  <key>NSDocumentsFolderUsageDescription</key><string>Ferry reads or writes the items you choose for a phone transfer.</string>
+  <key>NSDownloadsFolderUsageDescription</key><string>Ferry reads or writes the items you choose for a phone transfer.</string>
+  <key>NSDesktopFolderUsageDescription</key><string>Ferry reads or writes the items you choose for a phone transfer.</string>
+  <key>NSRemovableVolumesUsageDescription</key><string>Ferry copies selected files between your phone and the drive you choose.</string>
+</dict>
+</plist>

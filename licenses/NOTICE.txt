@@ -1,0 +1,7 @@
+Ferry uses libmtp 1.1.23 and libusb 1.0.30, dynamically linked under the
+GNU Lesser General Public License v2.1 or later. Copyright belongs to
+their respective authors. Credits and full licenses accompany this file.
+The source distribution includes the upstream sources and Homebrew build
+recipes in third-party. The binaries were relocated and ad-hoc signed for
+use within the app bundle. See the project README for rebuilding with
+modified copies. Rust dependency notices are in Rust-dependencies.txt.

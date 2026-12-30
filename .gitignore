@@ -1,0 +1,10 @@
+/target/
+/dist/
+.DS_Store
+.venv/
+__pycache__/
+*.dmg
+*.app/
+*.zip
+.env
+.env.*

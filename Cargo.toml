@@ -1,0 +1,16 @@
+[package]
+name = "ferry"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+description = "Browse Android storage and transfer files over USB on macOS"
+
+[dependencies]
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+
+[profile.release]
+strip = "symbols"
+lto = "thin"

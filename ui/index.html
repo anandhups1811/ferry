@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Ferry</title><style>/*STYLE*/</style>
+</head>
+<body>
+<aside>
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="purple" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#9f8afa"/><stop offset=".58" stop-color="#7152ef"/><stop offset="1" stop-color="#4e31c4"/></linearGradient></defs><rect x="0" y="0" width="40" height="40" rx="11" fill="url(#purple)"/><path fill="#fff" d="M5 22 34 16 24 31H13Z"/><path fill="#c9c3ff" d="M10 19 24 7 27 15.5Z"/><path fill="#e5dfff" d="M13 31 34 16 24 31Z"/></svg>Ferry</div>
+  <nav>
+    <button id="filesTab" class="selected" data-icon="folder">Files</button>
+    <button id="transfersTab" data-icon="swap">Transfers<span id="badge" hidden></span></button>
+  </nav>
+  <section id="device" hidden>
+    <h3>Device</h3>
+    <div class="phone"><span data-icon="phone"></span><b id="deviceName"></b><button class="icon" id="disconnect" title="Disconnect" aria-label="Disconnect" data-icon="eject"></button></div>
+    <div id="volumes"></div>
+    <div id="space"></div>
+  </section>
+  <div class="spacer"></div>
+  <nav class="secondary">
+    <button id="help" data-icon="help">Connection help</button>
+    <button id="settings" data-icon="settings">Settings</button>
+  </nav>
+</aside>
+<main>
+  <header><h1 id="heading">Files</h1><div class="spacer"></div><span id="status">No device connected</span></header>
+  <section id="filesPage" class="page">
+    <section id="welcome">
+      <!--ART-->
+      <h2>Connect your Android phone</h2>
+      <ol>
+        <li>Unlock your phone and connect it with a USB cable.</li>
+        <li>Tap the USB notification on your phone.</li>
+        <li>Select <strong>File transfer</strong> or <strong>File transfer / Android Auto</strong>.</li>
+      </ol>
+      <button class="primary scan" id="scan" data-icon="refresh">Scan for devices</button>
+    </section>
+    <section id="browser" class="page" hidden>
+      <div id="location">
+        <button class="icon" id="up" data-icon="up" title="Enclosing folder" aria-label="Enclosing folder"></button>
+        <div id="crumbs"></div>
+        <button class="icon" id="refresh" data-icon="refresh" title="Refresh (⌘R)" aria-label="Refresh"></button>
+        <label class="search" data-icon="search"><input type="search" id="search" placeholder="Search this folder" aria-label="Search this folder" spellcheck="false"></label>
+      </div>
+      <div id="actions">
+        <button class="primary" data-icon="upload" id="upload" title="Send files or folders (⌘U)">Send to phone</button>
+        <button data-icon="download" id="download" title="Save selected items (⌘S)">Save to Mac</button>
+        <div class="spacer"></div>
+        <button data-icon="eye" id="preview" title="Quick Look (Space)">Preview</button>
+        <button class="icon" data-icon="new" id="mkdir" title="New folder" aria-label="New folder"></button>
+      </div>
+      <div id="columns" class="columns">
+        <input type="checkbox" id="all" aria-label="Select all visible items">
+        <button data-sort="name">Name</button><button data-sort="modified">Modified</button><button data-sort="size">Size</button>
+      </div>
+      <div id="list" tabindex="0" role="listbox" aria-label="Phone files" aria-multiselectable="true"><div id="rows"></div></div>
+      <footer id="summary"></footer>
+    </section>
+  </section>
+  <section id="transfersPage" class="page" hidden>
+    <div id="historyHead"><b>This session</b><div class="spacer"></div><button id="clear">Clear history</button></div>
+    <div id="history"></div>
+  </section>
+  <div id="progress" hidden><span id="direction"></span><div class="grow"><div class="line"><b id="copyName"></b><span id="percent"></span></div><div class="track"><div id="bar"></div></div><small id="counter"></small></div><button id="cancel">Cancel</button></div>
+  <div role="status" id="toast" hidden><div id="message"></div><button id="show" hidden>Show in Finder</button><button class="icon" id="closeToast" aria-label="Dismiss" data-icon="x"></button></div>
+</main>
+<dialog id="modal"><div class="line"><h2 id="modalTitle"></h2><div class="spacer"></div><button id="closeModal" class="icon" aria-label="Close" data-icon="x"></button></div>
+  <div id="helpBody" hidden>
+    <h4>Check the cable</h4><p>Use a cable that supports data. Try a different USB port or connect directly to your Mac without a hub.</p>
+    <h4>Allow file access</h4><p>Unlock the phone. Open its USB notification and choose File transfer (MTP). Approve any access prompts on both devices.</p>
+    <h4>Give Ferry access to the phone</h4><p>Close other transfer apps, including Smart Switch. Leave just one phone connected, then scan again.</p>
+    <button class="primary" data-icon="refresh" id="helpScan">Scan for devices</button>
+  </div>
+  <div id="settingsBody" hidden>
+    <label class="pref"><span><b>Scan automatically</b><small>Check on launch and when a USB device connects.</small></span><input type="checkbox" id="autoScan" role="switch"></label>
+    <label class="pref"><span><b>Show hidden items</b><small>Include names that begin with a dot in the file list.</small></span><input type="checkbox" id="hidden" role="switch"></label>
+    <p>Ferry 1.0 · Android file transfer over USB</p>
+  </div>
+  <form id="newBody" hidden>
+    <input id="folderName" type="text" maxlength="254" placeholder="Folder name" required aria-label="Folder name" autocomplete="off">
+    <div class="line"><div class="spacer"></div><button id="stopNew" type="button">Cancel</button><button class="primary" type="submit" id="create">Create folder</button></div>
+  </form>
+</dialog>
+<script>/*APP*/</script>
+</body>
+</html>
